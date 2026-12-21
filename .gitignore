@@ -1,0 +1,25 @@
+# Full dataset (large, separate license). Only small samples are tracked.
+data/*
+!data/sample/
+!data/sample/*
+*.dump
+
+# Secrets
+.env
+*.env
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Airflow / Docker
+logs/
+airflow.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
