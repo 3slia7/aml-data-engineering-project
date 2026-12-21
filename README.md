@@ -49,7 +49,7 @@ An alert means a rule was triggered and needs review. It does not prove money la
 - [x] Star schema, staging, validation, rejected rows, pipeline run log
 - [x] AML rules and `alert_fact`
 - [x] Data quality checks and a rejected-rows / idempotency test
-- [ ] Python ingestion with pandas `chunksize` (`src/`)
-- [ ] `summary_transaction_daily`
-- [ ] Airflow DAG (`dags/`)
-- [ ] Streamlit dashboard (`dashboard/`)
+- [x] Python ingestion with pandas `chunksize` (`src/`)
+- [x] `summary_transaction_daily`
+- [x] Airflow DAG (`dags/`)
+- [x] Streamlit dashboard (`dashboard/`)
