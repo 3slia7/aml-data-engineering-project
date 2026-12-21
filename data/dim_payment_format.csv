@@ -1,0 +1,8 @@
+payment_format_sk,payment_format_name
+1,Reinvestment
+2,Cheque
+3,Credit Card
+4,ACH
+5,Cash
+6,Wire
+7,Bitcoin
